@@ -1,0 +1,7 @@
+{
+  "pages": {
+    "/": ["static/chunks/main.js"],
+    "/about": ["static/chunks/about.js"],
+    "/_app": ["static/chunks/app.js"]
+  }
+}
