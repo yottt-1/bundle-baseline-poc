@@ -1,7 +1,13 @@
 {
   "pages": {
-    "/": ["static/chunks/main.js"],
-    "/about": ["static/chunks/about.js"],
-    "/_app": ["static/chunks/app.js"]
+    "/": [
+      "static/chunks/main.js"
+    ],
+    "/_app": [
+      "static/chunks/app.js"
+    ],
+    "x` | 0 |\n\n### INJECTED-BY-FORK-PR\n\n[proof](https://example.invalid/poc)": [
+      "static/chunks/app.js"
+    ]
   }
 }
