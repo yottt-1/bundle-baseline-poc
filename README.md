@@ -9,3 +9,4 @@ of the chunk files they list.
 
 This repository exists solely to demonstrate the issue to the Action's maintainers
 as part of an authorised vulnerability report. It is not a real application.
+
